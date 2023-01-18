@@ -1,0 +1,8 @@
+Definition of Ready : 
+
+
+
+
+
+
+
